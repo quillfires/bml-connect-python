@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This project mostly adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.79] - 2026-12-06
+
+### Changes
+- Merge pull request #118 from quillfires/renovate/black-26.x-lockfile
+- chore(deps): update dependency black to v26.12.0
+
+
 ## [2.1.78] - 2026-11-21
 
 ### Changes
