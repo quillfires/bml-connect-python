@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This project mostly adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.80] - 2026-12-08
+
+### Changes
+- Merge pull request #119 from quillfires/renovate/poetry-2.x
+- chore(deps): update dependency poetry to v2.5.3
+
+
 ## [2.1.79] - 2026-12-06
 
 ### Changes
